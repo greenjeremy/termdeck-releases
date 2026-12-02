@@ -1,6 +1,6 @@
 # TermDeck releases
 
-Installers for **TermDeck**, a MobaXterm-style terminal and session manager for macOS and Windows with a built-in FortiGate toolkit. The source code is in a private repo; this repo only holds releases.
+Installers for **TermDeck**, an all-in-one terminal and session manager for macOS and Windows with a built-in FortiGate toolkit. The source code is in a private repo; this repo only holds releases.
 
 ## Download
 
